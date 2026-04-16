@@ -1,0 +1,74 @@
+[
+  {
+    "ioc": "8.8.8.8",
+    "type": "ip",
+    "timestamp": "2026-04-13 10:08:32",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "US",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "1.1.1.1",
+    "type": "ip",
+    "timestamp": "2026-04-13 10:08:37",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "AU",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "google.com",
+    "type": "domain",
+    "timestamp": "2026-04-13 10:08:43",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "example.com",
+    "type": "domain",
+    "timestamp": "2026-04-13 10:08:47",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 50,
+    "risk_score": 30,
+    "risk_level": "MEDIUM"
+  },
+  {
+    "ioc": "44d88612fea8a8f36de82e1278abb02f",
+    "type": "hash",
+    "timestamp": "2026-04-13 10:08:52",
+    "vt_malicious": 67,
+    "vt_total": 76,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 35,
+    "risk_score": 70,
+    "risk_level": "CRITICAL"
+  },
+  {
+    "ioc": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "type": "hash",
+    "timestamp": "2026-04-13 10:08:57",
+    "vt_malicious": 67,
+    "vt_total": 76,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 35,
+    "risk_score": 70,
+    "risk_level": "CRITICAL"
+  }
+]

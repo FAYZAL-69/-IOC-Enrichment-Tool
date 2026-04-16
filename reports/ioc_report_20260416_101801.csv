@@ -1,0 +1,19 @@
+ioc,type,timestamp,vt_malicious,vt_suspicious,vt_total_scans,abuse_score,abuse_reports,country,isp,otx_pulses,otx_reputation,risk_score,risk_level
+8.8.8.8,ip,2026-04-16 10:14:39,0,0,94,0,39,US,Google LLC,0,Clean,0,CLEAN
+1.1.1.1,ip,2026-04-16 10:14:45,0,0,94,0,192,AU,APNIC and Cloudflare DNS Resolver project,0,Clean,0,CLEAN
+208.67.222.222,ip,2026-04-16 10:14:50,0,0,94,0,5,US,"Cisco OpenDNS, LLC",50,Malicious,30,MEDIUM
+google.com,domain,2026-04-16 10:14:55,0,0,94,0,0,N/A,N/A,0,Clean,0,CLEAN
+microsoft.com,domain,2026-04-16 10:15:00,0,0,94,0,0,N/A,N/A,0,Clean,0,CLEAN
+github.com,domain,2026-04-16 10:15:04,0,0,94,0,0,N/A,N/A,0,Clean,0,CLEAN
+cloudflare.com,domain,2026-04-16 10:15:08,0,0,94,0,0,N/A,N/A,50,Malicious,30,MEDIUM
+185.220.101.1,ip,2026-04-16 10:15:12,15,3,94,100,134,DE,Artikel10 e.V.,0,Unknown,70,CRITICAL
+45.155.205.233,ip,2026-04-16 10:15:54,15,0,94,7,3,RU,Cloud Technologies LLC trading as Cloud.ru,26,Malicious,72,CRITICAL
+192.42.116.16,ip,2026-04-16 10:16:01,17,4,94,100,168,NL,TOR EXIT AND MORE,0,Unknown,70,CRITICAL
+44d88612fea8a8f36de82e1278abb02f,hash,2026-04-16 10:16:44,67,0,76,0,0,N/A,N/A,40,Malicious,70,CRITICAL
+ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa,hash,2026-04-16 10:17:01,66,0,76,0,0,N/A,N/A,50,Malicious,70,CRITICAL
+c3499c2729730a7f807efb8676a92dcb6f8a9f49,hash,2026-04-16 10:17:06,0,0,0,0,0,N/A,N/A,0,Clean,0,CLEAN
+example-test-domain-12345.com,domain,2026-04-16 10:17:23,0,0,94,0,0,N/A,N/A,0,Clean,0,CLEAN
+random-subdomain.nonexistent.xyz,domain,2026-04-16 10:17:39,0,0,94,0,0,N/A,N/A,0,Clean,0,CLEAN
+invalid.invalidtld,domain,2026-04-16 10:17:43,0,0,0,0,0,N/A,N/A,0,Unknown,0,CLEAN
+127.0.0.1,ip,2026-04-16 10:17:47,0,0,94,0,1995,,,0,Unknown,0,CLEAN
+192.168.1.1,ip,2026-04-16 10:17:53,0,0,94,0,3,,,0,Unknown,0,CLEAN

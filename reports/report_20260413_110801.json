@@ -1,0 +1,110 @@
+[
+  {
+    "ioc": "8.8.8.8",
+    "type": "ip",
+    "timestamp": "2026-04-13 11:06:32",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "US",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "1.1.1.1",
+    "type": "ip",
+    "timestamp": "2026-04-13 11:06:37",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "AU",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "google.com",
+    "type": "domain",
+    "timestamp": "2026-04-13 11:06:42",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "microsoft.com",
+    "type": "domain",
+    "timestamp": "2026-04-13 11:06:46",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "185.220.101.1",
+    "type": "ip",
+    "timestamp": "2026-04-13 11:06:50",
+    "vt_malicious": 14,
+    "vt_total": 94,
+    "abuse_score": 100,
+    "country": "DE",
+    "otx_pulses": 0,
+    "risk_score": 70,
+    "risk_level": "CRITICAL"
+  },
+  {
+    "ioc": "45.155.205.233",
+    "type": "ip",
+    "timestamp": "2026-04-13 11:07:32",
+    "vt_malicious": 15,
+    "vt_total": 94,
+    "abuse_score": 7,
+    "country": "RU",
+    "otx_pulses": 26,
+    "risk_score": 72,
+    "risk_level": "CRITICAL"
+  },
+  {
+    "ioc": "44d88612fea8a8f36de82e1278abb02f",
+    "type": "hash",
+    "timestamp": "2026-04-13 11:07:37",
+    "vt_malicious": 67,
+    "vt_total": 76,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 35,
+    "risk_score": 70,
+    "risk_level": "CRITICAL"
+  },
+  {
+    "ioc": "thisdomaindoesnotexist12345.com",
+    "type": "domain",
+    "timestamp": "2026-04-13 11:07:55",
+    "vt_malicious": 0,
+    "vt_total": 94,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "abc.def",
+    "type": "domain",
+    "timestamp": "2026-04-13 11:07:58",
+    "vt_malicious": 0,
+    "vt_total": 0,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  }
+]

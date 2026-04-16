@@ -1,0 +1,6 @@
+ioc,type,timestamp,vt_malicious,vt_suspicious,vt_total_scans,abuse_score,abuse_reports,country,isp,otx_pulses,otx_reputation,risk_score,risk_level
+185.220.101.1,ip,2026-04-16 10:22:39,15,3,94,100,134,DE,Artikel10 e.V.,0,Unknown,70,CRITICAL
+45.155.205.233,ip,2026-04-16 10:23:22,15,0,94,7,3,RU,Cloud Technologies LLC trading as Cloud.ru,26,Malicious,72,CRITICAL
+192.42.116.16,ip,2026-04-16 10:23:28,17,4,94,100,168,NL,TOR EXIT AND MORE,0,Unknown,70,CRITICAL
+44d88612fea8a8f36de82e1278abb02f,hash,2026-04-16 10:24:11,66,0,76,0,0,N/A,N/A,40,Malicious,70,CRITICAL
+ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa,hash,2026-04-16 10:24:15,66,0,76,0,0,N/A,N/A,50,Malicious,70,CRITICAL

@@ -1,0 +1,10 @@
+ioc,type,timestamp,vt_malicious,vt_total,abuse_score,country,otx_pulses,risk_score,risk_level
+8.8.8.8,ip,2026-04-13 11:06:32,0,94,0,US,0,0,CLEAN
+1.1.1.1,ip,2026-04-13 11:06:37,0,94,0,AU,0,0,CLEAN
+google.com,domain,2026-04-13 11:06:42,0,94,0,N/A,0,0,CLEAN
+microsoft.com,domain,2026-04-13 11:06:46,0,94,0,N/A,0,0,CLEAN
+185.220.101.1,ip,2026-04-13 11:06:50,14,94,100,DE,0,70,CRITICAL
+45.155.205.233,ip,2026-04-13 11:07:32,15,94,7,RU,26,72,CRITICAL
+44d88612fea8a8f36de82e1278abb02f,hash,2026-04-13 11:07:37,67,76,0,N/A,35,70,CRITICAL
+thisdomaindoesnotexist12345.com,domain,2026-04-13 11:07:55,0,94,0,N/A,0,0,CLEAN
+abc.def,domain,2026-04-13 11:07:58,0,0,0,N/A,0,0,CLEAN

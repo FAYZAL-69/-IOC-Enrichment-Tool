@@ -1,0 +1,37 @@
+8.8.8.8
+1.1.1.1
+208.67.222.222
+google.com
+microsoft.com
+github.com
+cloudflare.com
+185.220.101.1
+45.155.205.233
+192.42.116.16
+
+# EICAR test file (MD5)
+44d88612fea8a8f36de82e1278abb02f
+
+# WannaCry ransomware (SHA256)
+ed01ebfbc9eb5bbea545af4d01bf5f1071661840480439c6e5babe8e080e41aa
+
+# Emotet malware (SHA1)
+c3499c2729730a7f807efb8676a92dcb6f8a9f49
+
+example-test-domain-12345.com
+random-subdomain.nonexistent.xyz
+
+999.999.999.999
+invalid.invalidtld
+this_is_not_valid
+abcd1234
+
+
+127.0.0.1
+
+
+192.168.1.1
+
+
+中国.com
+

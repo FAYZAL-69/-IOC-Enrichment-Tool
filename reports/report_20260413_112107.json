@@ -1,0 +1,26 @@
+[
+  {
+    "ioc": "abc.def",
+    "type": "domain",
+    "timestamp": "2026-04-13 11:20:59",
+    "vt_malicious": 0,
+    "vt_total": 0,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 0,
+    "risk_score": 0,
+    "risk_level": "CLEAN"
+  },
+  {
+    "ioc": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "type": "hash",
+    "timestamp": "2026-04-13 11:21:03",
+    "vt_malicious": 0,
+    "vt_total": 0,
+    "abuse_score": 0,
+    "country": "N/A",
+    "otx_pulses": 10,
+    "risk_score": 30,
+    "risk_level": "MEDIUM"
+  }
+]
