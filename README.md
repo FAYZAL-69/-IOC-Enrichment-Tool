@@ -3,11 +3,11 @@
 Automates threat intelligence enrichment for IPs, domains, and file hashes using VirusTotal, AbuseIPDB, and AlienVault OTX.
 
 ## Features
-- ✅ Enriches IPs, domains, and file hashes
-- ✅ Queries 3 threat intel sources (VT, AbuseIPDB, OTX)
-- ✅ Risk scoring (0-100) with severity levels
-- ✅ Exports to CSV + JSON
-- ✅ Batch processing capability
+-  Enriches IPs, domains, and file hashes
+-  Queries 3 threat intel sources (VT, AbuseIPDB, OTX)
+-  Risk scoring (0-100) with severity levels
+-  Exports to CSV + JSON
+-  Batch processing capability
 
 ## Setup
 
@@ -35,7 +35,7 @@ API_KEYS = {
 
 ### Basic Usage
 ```bash
-python ioc_enricher.py input/sample_iocs.txt
+python ioc_enricher.py sample_iocs.txt
 ```
 
 ### Input Format
@@ -65,7 +65,7 @@ Results saved to `reports/` directory:
 
 ```
 IOC Enrichment Tool
-==================================================
+
 Reading IOCs from: input/sample_iocs.txt
 Found 5 IOCs
 Enriching ip: 8.8.8.8
@@ -76,16 +76,15 @@ Enriching domain: malicious-site.com
   CSV: reports/ioc_report_20240115_143022.csv
   JSON: reports/ioc_report_20240115_143022.json
 
-==================================================
 ENRICHMENT SUMMARY
-==================================================
+
 Total IOCs processed: 5
   CRITICAL: 2
   HIGH:     1
   MEDIUM:   1
   LOW:      0
   CLEAN:    1
-==================================================
+
 ```
 
 ## Directory Structure
@@ -109,19 +108,6 @@ ioc-enrichment/
 
 Script includes 1-second delay between requests to respect limits.
 
-## LinkedIn Post Template
-```
-🚀 Built a Python SOC automation that enriches 100+ IOCs in <30 seconds!
-
-✅ Auto-queries VirusTotal + AbuseIPDB + AlienVault OTX
-✅ Risk scoring algorithm (CRITICAL/HIGH/MEDIUM/LOW)
-✅ Exports CSV/JSON reports for IR teams
-
-Saving SOC analysts hours of manual lookup work daily.
-
-Full code + demo → [Your GitHub Link]
-
-#Cybersecurity #SOC #Python #ThreatIntel #Automation #InfoSec
 ```
 
 ## Customization Ideas
@@ -132,5 +118,3 @@ Full code + demo → [Your GitHub Link]
 - Add IOC deduplication
 - Support bulk CSV imports
 
-## License
-MIT - Free to use and modify
